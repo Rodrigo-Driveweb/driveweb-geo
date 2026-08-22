@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Build / dependencies (none required, but guard anyway)
+node_modules/
+vendor/
+*.zip
+
+# Compiled translations (ship .pot; .mo generated per-locale)
+languages/*.mo

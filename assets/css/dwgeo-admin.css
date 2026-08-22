@@ -1,0 +1,150 @@
+/**
+ * DriveWeb GEO — admin styles.
+ */
+
+.dwgeo-wrap .dwgeo-lead {
+	max-width: 720px;
+	font-size: 14px;
+	color: #50575e;
+}
+
+.dwgeo-select {
+	min-width: 320px;
+	max-width: 100%;
+	margin-right: 8px;
+}
+
+.dwgeo-results,
+.dwgeo-mb-results {
+	margin-top: 16px;
+}
+
+/* Score gauge */
+.dwgeo-score {
+	display: inline-flex;
+	align-items: baseline;
+	gap: 14px;
+	padding: 14px 20px;
+	border-radius: 10px;
+	color: #fff;
+	margin-bottom: 16px;
+}
+.dwgeo-score.is-good { background: #1a7f37; }
+.dwgeo-score.is-mid  { background: #bf8700; }
+.dwgeo-score.is-low  { background: #b32d2e; }
+.dwgeo-score__num {
+	font-size: 30px;
+	font-weight: 700;
+	line-height: 1;
+}
+.dwgeo-score__num span {
+	font-size: 14px;
+	font-weight: 400;
+	opacity: 0.85;
+}
+.dwgeo-score__grade {
+	font-size: 22px;
+	font-weight: 700;
+	background: rgba( 255, 255, 255, 0.2 );
+	border-radius: 6px;
+	padding: 4px 12px;
+}
+
+/* Check list */
+.dwgeo-checks {
+	margin: 0 0 16px;
+	padding: 0;
+	list-style: none;
+	max-width: 760px;
+}
+.dwgeo-check {
+	display: grid;
+	grid-template-columns: 14px 1fr;
+	gap: 4px 10px;
+	padding: 10px 0;
+	border-bottom: 1px solid #e0e0e0;
+}
+.dwgeo-check__dot {
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	margin-top: 4px;
+}
+.dwgeo-check.is-pass .dwgeo-check__dot { background: #1a7f37; }
+.dwgeo-check.is-warn .dwgeo-check__dot { background: #bf8700; }
+.dwgeo-check.is-fail .dwgeo-check__dot { background: #b32d2e; }
+.dwgeo-check__label {
+	font-weight: 600;
+}
+.dwgeo-check__advice {
+	grid-column: 2;
+	color: #50575e;
+	font-size: 13px;
+}
+
+/* Recommendations */
+.dwgeo-h3 {
+	margin: 20px 0 8px;
+	font-size: 15px;
+}
+.dwgeo-recs {
+	max-width: 760px;
+	margin: 0;
+	padding-left: 20px;
+}
+.dwgeo-recs li {
+	margin-bottom: 8px;
+	color: #3c434a;
+}
+
+/* Notes / errors */
+.dwgeo-note {
+	color: #50575e;
+	font-style: italic;
+}
+.dwgeo-error {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+/* Schema preview */
+.dwgeo-json {
+	width: 100%;
+	font-family: Menlo, Consolas, monospace;
+	font-size: 12px;
+	white-space: pre;
+	overflow: auto;
+}
+.dwgeo-toggle {
+	display: inline-block;
+	margin-left: 8px;
+}
+.dwgeo-save-status {
+	color: #1a7f37;
+	font-size: 13px;
+}
+
+/* Metabox badges */
+.dwgeo-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 4px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+}
+.dwgeo-badge--on {
+	background: #1a7f37;
+	color: #fff;
+}
+.dwgeo-badge--off {
+	background: #dcdcde;
+	color: #3c434a;
+}
+.dwgeo-metabox .dwgeo-mb-results .dwgeo-score {
+	padding: 8px 12px;
+}
+.dwgeo-metabox .dwgeo-score__num {
+	font-size: 22px;
+}
